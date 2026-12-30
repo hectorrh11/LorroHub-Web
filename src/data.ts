@@ -1,4 +1,4 @@
-export type CategoryKey = "juegos" | "audio" | "herramientas" | "comunicacion";
+export type CategoryKey = "juegos" | "audio" | "herramientas" | "comunicacion" | "multimedia";
 export type AppStatus = "stable" | "beta";
 
 export interface AppFeature {
@@ -254,5 +254,43 @@ export const APPS: AppInfo[] = [
       { src: "./img/lorromc/emerald-bright.png", caption: "Tema claro esmeralda" },
       { src: "./img/lorromc/schematics-page2.png", caption: "Página de Schematics de la instancia" },
     ],
+  },
+  {
+    slug: "lorroplay",
+    name: "LorroPlay",
+    category: "Multimedia",
+    categoryKey: "multimedia",
+    status: "stable",
+    version: "0.1.0",
+    tagline: "Centro multimedia personal 100 % local",
+    blurb:
+      "Biblioteca que nunca mueve tus archivos, metadatos TMDB en español, reproductor GStreamer integrado y descargas con motor BitTorrent propio. Todo en Rust nativo: sin Electron.",
+    description:
+      "LorroPlay lee tu biblioteca de películas y series donde tú la tengas —nunca mueve, renombra ni reubica tus archivos— y la enriquece con metadatos e imágenes de TMDB en español. El vídeo se reproduce dentro de la propia ventana con un motor GStreamer integrado, con pistas de audio y subtítulos, sincronía, velocidad, reanudación y encadenado automático de episodios. Las descargas usan un motor BitTorrent nativo en Rust y un buscador compatible con los plugins Nova3 de qBittorrent ejecutado en un runtime Python embebido: no necesitas tener qBittorrent. Al terminar una descarga, LorroPlay la asocia sola al catálogo y organiza los archivos según tu preferencia. Escrito íntegramente en Rust con egui: sin Chromium, sin cuentas y sin telemetría.",
+    sizeLabel: "110,6 MB",
+    filename: "LorroPlay-Setup-x64.exe",
+    downloadUrl:
+      "https://github.com/hectorrh11/LorroHub-Releases/releases/download/lorroplay-v0.1.0/LorroPlay-Setup-x64.exe",
+    releaseUrl:
+      "https://github.com/hectorrh11/LorroHub-Releases/releases/tag/lorroplay-v0.1.0",
+    sha256: "a50d30bc3574920e2e5d1a173cd5313b0f8ae32847a703a19e5e56079a9f7906",
+    logo: "./img/lorroplay/logo.png",
+    accent: "#78a0ff",
+    accentSoft: "rgba(120, 160, 255, 0.16)",
+    features: [
+      { title: "Biblioteca sin tocar tus archivos", text: "Escaneo cancelable y parser de nombres para películas y series; las carpetas in-app son lógicas." },
+      { title: "Reproductor en la ventana", text: "GStreamer en proceso, con pistas de audio y subtítulos, velocidad, reanudación y encadenado de episodios." },
+      { title: "Buscadores Nova3", text: "Plugins Python oficiales y comunitarios en un runtime embebido; no requiere qBittorrent." },
+      { title: "Descargas con motor propio", text: "BitTorrent nativo (librqbit) que asocia la descarga terminada a TMDB y la organiza de forma segura." },
+      { title: "Seguimiento real", text: "Estados personales y estadísticas de tiempo visto con reloj monotónico: el tiempo en pausa no cuenta." },
+      { title: "Metadatos en español", text: "Pósters, sinopsis y temporadas de TMDB (es-ES con fallback); la clave vive en el keyring del sistema." },
+    ],
+    screenshots: [
+      { src: "./img/lorroplay/detalle-pelicula.png", caption: "Ficha de película con reparto, géneros y búsqueda de fuentes de vídeo" },
+      { src: "./img/lorroplay/configuracion.png", caption: "Configuración: biblioteca, descargas, reproductor y aceleración por hardware" },
+      { src: "./img/lorroplay/buscadores-plugins.png", caption: "Buscadores con plugins Nova3 y diálogo «Acerca de»" },
+    ],
+    note:
+      "El instalador no lleva firma de código: Windows SmartScreen puede mostrar un aviso al ejecutarlo; el SHA-256 publicado permite verificarlo antes de abrirlo. Además de Windows x64, LorroPlay tiene paquete nativo para Linux (Arch/CachyOS).",
   },
 ];

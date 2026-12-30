@@ -266,14 +266,14 @@ export const APPS: AppInfo[] = [
     blurb:
       "Biblioteca que nunca mueve tus archivos, metadatos TMDB en español, reproductor GStreamer integrado y descargas con motor BitTorrent propio. Todo en Rust nativo: sin Electron.",
     description:
-      "LorroPlay lee tu biblioteca de películas y series donde tú la tengas —nunca mueve, renombra ni reubica tus archivos— y la enriquece con metadatos e imágenes de TMDB en español. El vídeo se reproduce dentro de la propia ventana con un motor GStreamer integrado, con pistas de audio y subtítulos, sincronía, velocidad, reanudación y encadenado automático de episodios. Las descargas usan un motor BitTorrent nativo en Rust y un buscador compatible con los plugins Nova3 de qBittorrent ejecutado en un runtime Python embebido: no necesitas tener qBittorrent. Al terminar una descarga, LorroPlay la asocia sola al catálogo y organiza los archivos según tu preferencia. Escrito íntegramente en Rust con egui: sin Chromium, sin cuentas y sin telemetría.",
+      "LorroPlay lee tu biblioteca de películas y series donde tú la tengas —nunca mueve, renombra ni reubica tus archivos— y la enriquece con metadatos e imágenes de TMDB en español. El vídeo se reproduce dentro de la propia ventana con un motor GStreamer integrado, con pistas de audio y subtítulos, sincronía, velocidad, reanudación y encadenado automático de episodios. Las descargas usan un motor BitTorrent nativo en Rust y un buscador compatible con los plugins Nova3 de qBittorrent ejecutado en un runtime Python embebido: no necesitas tener qBittorrent. Al terminar una descarga, LorroPlay la asocia sola al catálogo y organiza los archivos según tu preferencia. El instalador incluye el runtime de GStreamer completo y autónomo: no hace falta tenerlo instalado. Escrito íntegramente en Rust con egui: sin Chromium, sin cuentas y sin telemetría.",
     sizeLabel: "110,6 MB",
     filename: "LorroPlay-Setup-x64.exe",
     downloadUrl:
       "https://github.com/hectorrh11/LorroHub-Releases/releases/download/lorroplay-v0.1.0/LorroPlay-Setup-x64.exe",
     releaseUrl:
       "https://github.com/hectorrh11/LorroHub-Releases/releases/tag/lorroplay-v0.1.0",
-    sha256: "a50d30bc3574920e2e5d1a173cd5313b0f8ae32847a703a19e5e56079a9f7906",
+    sha256: "D1F9A885BEE204C0A5DBFD8BEF15FA36816C32D9660A01EC7FBF975144B176BD",
     logo: "./img/lorroplay/logo.png",
     accent: "#78a0ff",
     accentSoft: "rgba(120, 160, 255, 0.16)",
@@ -291,6 +291,6 @@ export const APPS: AppInfo[] = [
       { src: "./img/lorroplay/buscadores-plugins.png", caption: "Buscadores con plugins Nova3 y diálogo «Acerca de»" },
     ],
     note:
-      "El instalador no lleva firma de código: Windows SmartScreen puede mostrar un aviso al ejecutarlo; el SHA-256 publicado permite verificarlo antes de abrirlo. Además de Windows x64, LorroPlay tiene paquete nativo para Linux (Arch/CachyOS).",
+      "Reempaquetado el 30 dic (misma versión 0.1.0): el instalador ahora incluye el runtime de GStreamer completo y autónomo, ya sin dependencia de GStreamer/MSYS2 del sistema. No lleva firma de código: Windows SmartScreen puede mostrar un aviso al ejecutarlo; el SHA-256 publicado permite verificarlo antes de abrirlo. Además de Windows x64, LorroPlay tiene paquete nativo para Linux (Arch/CachyOS).",
   },
 ];

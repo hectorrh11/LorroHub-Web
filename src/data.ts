@@ -37,13 +37,13 @@ export interface AppInfo {
 export const HUB_REPO_URL = "https://github.com/hectorrh11/LorroHub-Web";
 
 export const HUB_DOWNLOAD = {
-  version: "0.1.0",
-  sizeLabel: "21,8 MB",
+  version: "0.2.0",
+  sizeLabel: "24,1 MB",
   filename: "LorroHub-Setup.exe",
   href: HUB_REPO_URL + "/releases/latest/download/LorroHub-Setup.exe",
   apiUrl: "https://api.github.com/repos/hectorrh11/LorroHub-Web/releases/latest",
   releaseUrl: HUB_REPO_URL + "/releases/latest",
-  sha256: "e0d552764ab38c8746d0b6dc3d77223e6d23ab2828f529ac6769248c59f53fbc",
+  sha256: "151f0a5617cb0f7d8b69da992af47e382e3faf556b7a694d9c2adae8905ae046",
 } as const;
 
 export const GITHUB_PROFILE = "https://github.com/hectorrh11";

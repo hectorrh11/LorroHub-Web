@@ -966,13 +966,22 @@ html.modal-open, html.modal-open body { overflow: hidden; }
 @media (max-width: 879px) { .dialog-gallery { padding: 20px 22px 0; } }
 .gallery-stage {
   position: relative;
-  aspect-ratio: 16 / 10;
+  display: flex; align-items: center; justify-content: center;
+  min-height: 240px;
   border-radius: 16px;
   overflow: hidden;
   background: #0b0d10;
   border: 1px solid var(--border);
 }
-#gallery-main { width: 100%; height: 100%; object-fit: cover; opacity: 1; transition: opacity .2s ease; }
+/* Capturas reales tienen proporciones muy distintas (de vertical a bandas
+   9:1): se muestran enteras con contain y tope de altura, sin recortes. */
+#gallery-main {
+  width: 100%; height: auto;
+  max-height: min(72vh, 640px);
+  object-fit: contain;
+  display: block;
+  opacity: 1; transition: opacity .2s ease;
+}
 #gallery-main.is-swapping { opacity: .35; }
 .gallery-nav {
   position: absolute; top: 50%; transform: translateY(-50%);
@@ -1007,7 +1016,7 @@ html.modal-open, html.modal-open body { overflow: hidden; }
   opacity: .62;
   transition: opacity .2s, border-color .2s;
 }
-.gallery-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.gallery-thumb img { width: 100%; height: 100%; object-fit: contain; }
 .gallery-thumb:hover { opacity: .9; }
 .gallery-thumb.is-active { opacity: 1; border-color: var(--orange); }
 

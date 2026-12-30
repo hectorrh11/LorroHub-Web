@@ -370,14 +370,14 @@ function renderDialog(app: AppInfo): void {
 <div class="dialog-grid">
   <div class="dialog-gallery">
     <div class="gallery-stage">
-      <img id="gallery-main" src="${first.src}" alt="${app.name}: ${first.caption}" width="1600" height="1000" />
+      <img id="gallery-main" src="${first.src}" alt="${app.name}: ${first.caption}" decoding="async" />
       <button type="button" class="gallery-nav prev" data-gallery-prev aria-label="Captura anterior"${app.screenshots.length < 2 ? " hidden" : ""}>${icons.chevronLeft}</button>
       <button type="button" class="gallery-nav next" data-gallery-next aria-label="Captura siguiente"${app.screenshots.length < 2 ? " hidden" : ""}>${icons.chevronRight}</button>
       <span class="gallery-count" id="gallery-count">1 / ${app.screenshots.length}</span>
     </div>
     <p class="gallery-caption" id="gallery-caption">${first.caption}</p>
     <div class="gallery-thumbs" role="group" aria-label="Capturas de ${app.name}">
-      ${app.screenshots.map((shot, i) => `<button type="button" class="gallery-thumb${i === 0 ? " is-active" : ""}" data-thumb-index="${i}" aria-label="Ver captura ${i + 1}: ${shot.caption}" aria-pressed="${i === 0}"><img src="${shot.src}" alt="" width="1600" height="1000" loading="lazy" decoding="async" /></button>`).join("")}
+      ${app.screenshots.map((shot, i) => `<button type="button" class="gallery-thumb${i === 0 ? " is-active" : ""}" data-thumb-index="${i}" aria-label="Ver captura ${i + 1}: ${shot.caption}" aria-pressed="${i === 0}"><img src="${shot.src}" alt="" loading="lazy" decoding="async" /></button>`).join("")}
     </div>
   </div>
   <div class="dialog-info">
